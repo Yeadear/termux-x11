@@ -133,4 +133,9 @@ E.g. <b>META</b> for <i>META key</i>, \n
     <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ System screen timeout (%s) is longer and takes priority</string>
     <string name="lorie_pref_screenIdleTimeoutSystem">System (%s)</string>
     <string name="lorie_pref_summary_followsReseed">Follows "Reseed screen while soft keyboard is open" while the bar is shown with the soft keyboard</string>
+
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="wrong_resolution_format">Wrong resolution format</string>
+    <string name="extra_keys_load_failed">Could not load and set the \"extra-keys\" property from the properties file: %s</string>
+    <string name="default_extra_keys_failed">Can\'t create default extra keys</string>
 </resources>
